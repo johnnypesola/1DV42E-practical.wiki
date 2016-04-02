@@ -1,0 +1,56 @@
+# Kort introduktion
+
+Nedan följer en anvisning vad du behöver installera för att få igång en utvecklingsmiljö för att utveckla en mobilapp i `react-native`. Denna guide är ett komplement till den [officiella guiden](https://facebook.github.io/react-native/docs/getting-started.html#content) som inte är komplett. Det krävs en hel del extra inställningar som upptäcktes efter en del `trial and error`.
+
+Allt är testat på windows 7.
+
+## 1. Vad du behöver för utrustning (Android)
+
+- En Android smartphone
+- En usb kabel så att du kan ansluta telefonen till datorn.
+
+## 2. Mjukvara att installera
+
+- [Android SDK](http://developer.android.com/sdk/index.html#Other)
+- [Python 2.7.X](https://www.python.org/downloads/)
+- Drivrutiner så att din dator kan hitta din smarttelefon.
+
+## 3. Android SDK specifikt
+
+Efter att Android SDK lagts in, öppna programmet `Android SDK Manager`.
+
+Se till att installera följande paket:
+- Tools > Android SDK Tools
+- Tools > Android SDK Platform-Tools
+- Tools > Android SDK Build-Tools (23.0.3)
+- Tools > Android SDK Build-Tools (23.0.2)
+- Tools > Android SDK Build-Tools (23.0.1)
+- Android 6.0 (API 23) > Allt
+- Android 5.1.1 (API 22) > Allt
+- Extras > Local Maven repository for Support Libraries
+- Extras > Android Support Library
+- Extras > Google Play services
+- Extras > Google Repository
+- Extras > Google USB Driver
+
+## 4. Inställningar att göra i Windows
+
+- Lägg till sökväg till python i miljövariabler om det behövs. Lägg till `C:\Python27` i `PATH`. Sökvägen kan vara en annan på din dator.
+- Lägg till sökväg till java i miljövariabler om det behövs. Skapa en ny miljövariabel `JAVA_HOME` som pekar till `C:\Progra~1\Java\jdk1.8.0_65`. Sökvägen kan vara en annan på din dator.
+- Lägg till sökväg till android sdk i miljövariabler om det behövs. Skapa en ny miljövariabel `ANDROID_HOME` som pekar till `C:\Users\[Ditt användarnamn]\AppData\Local\Android\android-sdk`. Sökvägen kan vara en annan på din dator.
+
+## 5. Klona github repositoriet
+
+Kör kommandot `git clone https://github.com/johnnypesola/1DV42E-practical.git` om du inte redan gjort det.
+
+Kör kommandot `git checkout dev` för att byta till dev branchen.
+
+## 6. Kommandon att köra för att testa på Android
+
+- Anslut telefonen till datorn med en usb kabel och kör kommandot `adb devices` för att lista anslutna android enheter. Om  din telefon inte står med så se till att du har rätt drivrutiner installerade.
+- Se till att du har en kommando prompt öppen i mappen `frontend\BookingSystemApp`
+- Följande kommando gör det möjligt för react-native appen att kommunicera med debug servern som senare startas på din dator. Körs endast en gång: `adb reverse tcp:8081 tcp:8081`
+- Genererar och installerar appen på telefonen: `react-native run-android`
+- Startar debug server på din dator som appen kommunicerar med: `react-native start`
+
+Nu har din android telefon appen `BookingSystemApp` installed. Starta den och hoppas på att inga felmeddelandet dyker upp.
