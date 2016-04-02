@@ -41,9 +41,10 @@ Se till att installera följande paket:
 
 ## 5. Klona github repositoriet
 
-Kör kommandot `git clone https://github.com/johnnypesola/1DV42E-practical.git` om du inte redan gjort det.
-
-Kör kommandot `git checkout dev` för att byta till dev branchen.
+- Kör kommandot `git clone https://github.com/johnnypesola/1DV42E-practical.git` om du inte redan gjort det.
+- Kör kommandot `git checkout dev` för att byta till dev branchen.
+- Kör kommandot `npm install -g react-native-cli` för att installera react native klienten. Här kan det dyka upp problem som jag missade att anteckna lösningar till. Googla efter lösningar.
+- Kör kommandot `npm install` för att installera övriga beroenden.
 
 ## 6. Kommandon att köra för att testa på Android
 
