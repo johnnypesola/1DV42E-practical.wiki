@@ -1,6 +1,6 @@
 # Kort introduktion
 
-Nedan följer en anvisning vad du behöver installera för att få igång en utvecklingsmiljö för att utveckla en mobilapp i `react-native`. Denna guide är ett komplement till den [officiella guiden](https://facebook.github.io/react-native/docs/getting-started.html#content) som inte är komplett. Det krävs en hel del extra inställningar som upptäcktes efter en del `trial and error`.
+Nedan följer en anvisning vad du behöver installera för att få igång en utvecklingsmiljö för att utveckla denna mobilapp i `react-native`. Denna guide är ett komplement till den [officiella guiden](https://facebook.github.io/react-native/docs/getting-started.html#content) som inte är komplett. Det krävs en hel del extra inställningar som upptäcktes efter en del `trial and error`.
 
 Allt är testat på windows 7.
 
