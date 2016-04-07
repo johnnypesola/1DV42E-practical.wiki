@@ -14,6 +14,7 @@ Allt är testat på windows 7.
 - [Android SDK](http://developer.android.com/sdk/index.html#Other)
 - [Python 2.7.X](https://www.python.org/downloads/)
 - Drivrutiner så att din dator kan hitta din smarttelefon.
+- Visual Studio
 
 ## 3. Android SDK specifikt
 
