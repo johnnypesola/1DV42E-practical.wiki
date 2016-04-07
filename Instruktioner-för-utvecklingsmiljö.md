@@ -35,6 +35,7 @@ Se till att installera följande paket:
 - Android 5.1.1 (API 22) > Allt
 - Extras > Local Maven repository for Support Libraries
 - Extras > Android Support Library
+- Extras > Android Support Repository
 - Extras > Google Play services
 - Extras > Google Repository
 - Extras > Google USB Driver
