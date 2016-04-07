@@ -15,8 +15,13 @@ Allt är testat på windows 7.
 - [Python 2.7.X](https://www.python.org/downloads/)
 - Drivrutiner så att din dator kan hitta din smarttelefon.
 - Visual Studio
+- Node.js
 
-## 3. Android SDK specifikt
+## 3. React native
+
+Installera react native genom följande kommando i en terminal: `npm install -g react-native-cli`
+
+## 4. Android SDK specifikt
 
 Efter att Android SDK lagts in, öppna programmet `Android SDK Manager`.
 
@@ -34,32 +39,32 @@ Se till att installera följande paket:
 - Extras > Google Repository
 - Extras > Google USB Driver
 
-## 4. Java JDK
+## 5. Java JDK
 
 - Du behöver ladda ner och installera Java Development Kit. [Ladda ner det här](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-## 5. node-gyp
+## 6. node-gyp
 
 Följ anvisningarna för att installera node gyp.
 https://github.com/nodejs/node-gyp
 
 Det här brukar krångla. Ofta behöver man installera "Visual C++ components" i Visual studio.
 
-## 6. Inställningar att göra i Windows
+## 7. Inställningar att göra i Windows
 
 - Lägg till sökväg till python i miljövariabler om det behövs. Lägg till `C:\Python27` i `PATH`. Sökvägen kan vara en annan på din dator.
 - Lägg till sökväg till java i miljövariabler om det behövs. Skapa en ny miljövariabel `JAVA_HOME` som pekar till `%PROGRAMFILES%\Java\jdk1.8.0_77`. Sökvägen kan vara en annan på din dator.
 - Lägg till sökväg till android sdk i miljövariabler om det behövs. `C:\Users\[Ditt användarnamn]\AppData\Local\Android\android-sdk\platform-tools`
 - Skapa en ny miljövariabel `ANDROID_HOME` som pekar till `C:\Users\[Ditt användarnamn]\AppData\Local\Android\android-sdk`. Sökvägen kan vara en annan på din dator.
 
-## 7. Klona github repositoriet
+## 8. Klona github repositoriet
 
 - Kör kommandot `git clone https://github.com/johnnypesola/1DV42E-practical.git` om du inte redan gjort det.
 - Kör kommandot `git checkout dev` för att byta till dev branchen.
 - Kör kommandot `npm install -g react-native-cli` för att installera react native klienten. Här kan det dyka upp problem som jag missade att anteckna lösningar till. Googla efter lösningar.
 - Kör kommandot `npm install` för att installera övriga beroenden.
 
-## 8. Kommandon att köra för att testa på Android
+## 9. Kommandon att köra för att testa på Android
 
 - Det första du måste göra är att sätta telefonen i usb-felsökningsläge. [Se denna video](https://www.youtube.com/watch?v=Ucs34BkfPB0)
 - Anslut telefonen till datorn med en usb kabel och kör kommandot `adb devices` för att lista anslutna android enheter. Om  din telefon inte står med så se till att du har rätt drivrutiner installerade.
